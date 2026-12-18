@@ -1,6 +1,6 @@
 <script setup>
 const { plusOne, toggle, deleteProg, getImageURL } = useProgsList()
-const { prog, showActions, readonly } = defineProps({ prog: Object, showActions: Boolean, readonly: Boolean })
+const { prog, showActions, readonly } = defineProps({ prog: Object, showActions: String, readonly: Boolean })
 
 // local page items
 const now = ref(new Date().toISOString())
@@ -20,7 +20,6 @@ async function delProg(id) {
 
 .cardsep {
   margin-top: 10px;
-  margin-bottom: 10px;
 }
 
 .shadow {
